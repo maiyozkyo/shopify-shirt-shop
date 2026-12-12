@@ -3,7 +3,7 @@
 A small clothing store on Shopify, set up end to end with scripts instead of clicking through the admin.
 **Saigon Thread is a fictional brand.** Products, prices and copy are made up for the demo; nothing is for sale and nothing ships.
 
-- Live store: https://demo-proposal-store.myshopify.com (password protected; password on request)
+- Live store: https://demo-proposal-store.myshopify.com (password protected; demoshop)
 - Theme: Shopify's [Dawn](https://github.com/Shopify/dawn) 16.2, customised through its JSON settings, not forked Liquid
 
 | Home | Collection | Product | Mobile |
